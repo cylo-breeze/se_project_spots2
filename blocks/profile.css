@@ -1,0 +1,117 @@
+.profile {
+  display: flex;
+  padding: 34px 0 20px;
+  border-bottom: 1px rgba(33, 33, 33, 0.4) solid;
+}
+.profile__avatar {
+  margin-right: 20px;
+  border-radius: 8px;
+  width: 190px;
+  height: 190px;
+}
+.profile__column {
+  display: flex;
+  flex-direction: column;
+}
+.profile__name {
+  margin: 0 0 12px;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 100%;
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  max-width: 420px;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+.profile__description {
+  margin: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  max-width: 420px;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(33, 33, 33, 0.7);
+  font-style: normal;
+  line-height: 100%;
+}
+.profile__edit-button {
+  color: #212121;
+  font-weight: 500;
+  display: flex;
+  background-color: transparent;
+  margin-top: auto;
+  max-width: 107.34px;
+  gap: 8px;
+  opacity: 70%;
+  font-size: 16px;
+  line-height: 100%;
+  border: none;
+  text-wrap: nowrap;
+  padding: 0;
+  cursor: pointer;
+}
+.profile__add-button {
+  border: none;
+  display: flex;
+  background-color: #212121;
+  color: #fcf5e5;
+  margin-left: auto;
+  max-width: 149px;
+  max-height: 52px;
+  padding: 18px 32px;
+  border-radius: 8px;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  align-self: flex-end;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  text-wrap: nowrap;
+}
+.profile__add-button:hover {
+  background-color: rgba(33, 33, 33, 0.8);
+  cursor: pointer;
+}
+.profile__edit-button:hover {
+  font-weight: 500;
+  opacity: 100%;
+}
+
+@media screen and (max-width: 627px) {
+  .profile {
+    flex-direction: column;
+    max-width: 288px;
+    align-items: center;
+    text-align: center;
+    padding-top: 20px;
+  }
+  .profile__avatar {
+    margin-right: 0;
+    height: 80px;
+    width: 80px;
+    margin-bottom: 12px;
+  }
+
+  .profile__add-button {
+    margin: 0;
+    max-width: none;
+    width: 100%;
+  }
+  .profile__name {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+  .profile__edit-button {
+    margin: 32px 0 20px;
+    width: 100%;
+    align-self: center;
+  }
+}
